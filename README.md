@@ -1,6 +1,6 @@
-# iict-archive
+# IICT_Git
 
-2026-2 정보문화기술입문 p5.js 과제 아카이브입니다. 루트의 `index.html`이 각 과제로 연결되는 홈페이지입니다.
+ICS_BEG 과제 저장소입니다.
 
 ## assignment1 — 사진 기반 점묘 스케치 (p5.js)
 
@@ -26,7 +26,3 @@
 - `libraries/` — p5.js, p5.sound
 - `photo.jpg` — 원본 사진
 - `프레젠테이션1.pdf` — 과제 발표 자료
-
-## assignment2 — 노이즈로 흐르는 점 격자 (p5.js)
-
-격자 위의 점들을 Perlin noise로 밀어서 물결처럼 흐르게 하는 스케치입니다. 마우스를 클릭하면 진폭, 스케일, 속도, 점 크기가 무작위로 바뀝니다.
