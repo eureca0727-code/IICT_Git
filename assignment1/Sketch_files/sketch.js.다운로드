@@ -1,0 +1,71 @@
+let img;
+
+function preload() {
+  img = loadImage('photo.jpg');
+}
+
+function setup() {
+  img.resize(400, 575); // 원본 비율(670:963)에 맞춰 리사이즈
+  createCanvas(img.width, img.height);
+  background(255);
+  noStroke();
+
+  // 영역 경계 (대략적인 y 좌표, 필요하면 숫자 조정)
+  let skyEnd = height * 0.28;    // 하늘: 0 ~ 28%
+  let forestEnd = height * 0.53; // 숲: 28% ~ 53%
+  // 잔디: 53% ~ 100%
+
+  drawSky(0, skyEnd);
+  drawForest(skyEnd, forestEnd);
+  drawGrass(forestEnd, height);
+}
+
+// 하늘 - 랜덤 크기 원
+function drawSky(yStart, yEnd) {
+  let numShapes = 2000;
+  for (let i = 0; i < numShapes; i++) {
+    let x = random(width);
+    let y = random(yStart, yEnd);
+    let c = img.get(x, y);
+    fill(c);
+
+    let d = random(6, 20); // 원 크기 랜덤
+    circle(x, y, d);
+  }
+}
+
+// 숲 - 세로로 긴 직사각형
+function drawForest(yStart, yEnd) {
+  let numShapes = 4400;
+  for (let i = 0; i < numShapes; i++) {
+    let x = random(width);
+    let y = random(yStart, yEnd);
+    let c = img.get(x, y);
+    fill(c);
+
+    let w = random(3, 8);    // 폭은 좁게
+    let h = random(15, 35);  // 높이는 길게
+    rectMode(CENTER);
+    rect(x, y, w, h);
+  }
+}
+
+// 잔디 - 회전된 타원 (풀잎 느낌)
+function drawGrass(yStart, yEnd) {
+  let numShapes = 20000;
+  for (let i = 0; i < numShapes; i++) {
+    let x = random(width);
+    let y = random(yStart, yEnd);
+    let c = img.get(x, y);
+    fill(c);
+
+    let w = random(2, 5);    // 얇고
+    let h = random(10, 22);  // 길쭉하게
+
+    push();
+    translate(x, y);
+    rotate(random(-PI / 6, PI / 6)); // 살짝만 기울여서 풀잎처럼
+    ellipse(0, 0, w, h);
+    pop();
+  }
+}
