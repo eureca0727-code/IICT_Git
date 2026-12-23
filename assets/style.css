@@ -10,3 +10,8 @@ th, td { border-bottom: 1px solid #000; padding: 4px 16px 4px 0; text-align: lef
 code { font-family: Consolas, monospace; font-size: 14px; }
 pre { border-left: 1px solid #000; padding-left: 12px; overflow-x: auto; }
 hr { border: 0; border-top: 1px solid #000; margin: 32px 0; }
+.run { position: relative; margin: 12px 0; border: 1px solid #000; overflow: hidden; width: fit-content; max-width: 100%; }
+.run img { margin: 0; border: 0; }
+.run iframe { display: block; border: 0; transform-origin: 0 0; }
+.run .play { position: absolute; left: 0; bottom: 0; padding: 4px 12px; background: #000; color: #fff; font-size: 14px; cursor: pointer; }
+.run:not(.on) { cursor: pointer; }

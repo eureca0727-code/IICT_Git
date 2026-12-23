@@ -4,9 +4,9 @@ title: 3. Button
 
 # 3. Button
 
-![HW3](../thumbnails/hw3.png)
+<div class="run" data-src="./" data-w="600" data-h="600" data-title="HW3 스케치" data-auto></div>
 
-[스케치 보기](./) · [원본 설명서 (PPTX)](HW3_설명서.pptx) · [처음으로](../)
+[스케치 크게 보기](./) · [원본 설명서 (PPTX)](HW3_설명서.pptx) · [처음으로](../)
 
 ## 무엇을 했나
 

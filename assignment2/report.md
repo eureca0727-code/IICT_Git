@@ -4,9 +4,9 @@ title: 2. Random
 
 # 2. Random
 
-![HW2](../thumbnails/hw2.png)
+<div class="run" data-src="./" data-w="870" data-h="455" data-title="HW2 스케치" data-auto></div>
 
-[스케치 보기](./) · [원본 설명서 (PDF)](설명서2.pdf) · [처음으로](../)
+[스케치 크게 보기](./) · [원본 설명서 (PDF)](설명서2.pdf) · [처음으로](../)
 
 ## 무엇을 했나
 

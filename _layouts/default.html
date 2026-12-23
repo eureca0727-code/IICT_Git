@@ -10,5 +10,39 @@
   <main>
     {{ content }}
   </main>
+  <script>
+  (function () {
+    function fit(d) {
+      var f = d.querySelector('iframe'); if (!f) return;
+      var w = +d.dataset.w, h = +d.dataset.h;
+      var s = Math.min(1, d.parentNode.clientWidth / w);
+      f.style.width = w + 'px'; f.style.height = h + 'px';
+      f.style.transform = 'scale(' + s + ')';
+      d.style.width = (w * s) + 'px'; d.style.height = (h * s) + 'px';
+    }
+    function start(d, focus) {
+      if (d.classList.contains('on')) return;
+      d.classList.add('on');
+      d.innerHTML = '';
+      var f = document.createElement('iframe');
+      f.src = d.dataset.src; f.title = d.dataset.title || '스케치';
+      f.onload = function () {
+        f.contentWindow.addEventListener('keydown', function (e) {
+          if (e.key === ' ' || e.key.indexOf('Arrow') === 0) e.preventDefault();
+        });
+        if (focus) f.contentWindow.focus();
+      };
+      d.appendChild(f); fit(d);
+    }
+    document.querySelectorAll('.run').forEach(function (d) {
+      if (d.hasAttribute('data-auto')) { start(d, false); return; }
+      var p = document.createElement('span');
+      p.className = 'play'; p.textContent = '▶ 여기서 실행';
+      d.appendChild(p);
+      d.addEventListener('click', function () { start(d, true); });
+    });
+    addEventListener('resize', function () { document.querySelectorAll('.run.on').forEach(fit); });
+  })();
+  </script>
 </body>
 </html>

@@ -4,9 +4,9 @@ title: 6. What If It Existed?
 
 # 6. What If It Existed?
 
-![HW6](../thumbnails/hw6.png)
+<div class="run" data-src="./" data-w="720" data-h="480" data-title="HW6 스케치" data-auto></div>
 
-[스케치 보기](./) · [원본 설명서 (PDF)](description.pdf) · [처음으로](../)
+[스케치 크게 보기](./) · [원본 설명서 (PDF)](description.pdf) · [처음으로](../)
 
 ## 무엇을 했나
 
@@ -19,6 +19,8 @@ title: 6. What If It Existed?
 그런데 뒤쪽으로 돌아가면 공이 사실 계단을 올라가고 있다. 착시 덕분에 이게 티가 안 난다.
 
 ## 조작
+
+키보드는 캔버스를 한 번 클릭한 다음에 먹는다.
 
 - 드래그: 계단 기울이기
 - SPACE: 공 추가

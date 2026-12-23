@@ -4,9 +4,9 @@ title: 5. Visualization
 
 # 5. Visualization
 
-![HW5](../thumbnails/hw5.png)
+<div class="run" data-src="./" data-w="1240" data-h="760" data-title="HW5 스케치" data-auto></div>
 
-[스케치 보기](./) · [원본 설명서 (PDF)](HW5_description.pdf) · [처음으로](../)
+[스케치 크게 보기](./) · [원본 설명서 (PDF)](HW5_description.pdf) · [처음으로](../)
 
 ## 무엇을 했나
 
@@ -21,6 +21,8 @@ title: 5. Visualization
 - 점 하나가 날씨 기록 하나다. 점이 위에서 떨어지면서 갈림길마다 조건에 따라 왼쪽, 오른쪽으로 갈라지고, 바닥에 닿으면 쌓인다.
 
 ## 조작
+
+키보드는 캔버스를 한 번 클릭한 다음에 먹는다.
 
 - R: 처음부터 다시
 

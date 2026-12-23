@@ -4,9 +4,9 @@ title: 1. Photo
 
 # 1. Photo
 
-![HW1](../thumbnails/hw1.png)
+<div class="run" data-src="./" data-w="400" data-h="600" data-title="HW1 스케치" data-auto></div>
 
-[스케치 보기](./) · [원본 발표 자료 (PDF)](프레젠테이션1.pdf) · [처음으로](../)
+[스케치 크게 보기](./) · [원본 발표 자료 (PDF)](프레젠테이션1.pdf) · [처음으로](../)
 
 ## 무엇을 했나
 
