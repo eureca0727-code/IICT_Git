@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "GowunBatang";
+  src: url("fonts/GowunBatang-subset.ttf") format("truetype");
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #f1e9da;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto !important;
+  height: auto !important;
+}
+
+#notice {
+  color: #3b322b;
+  font-family: "GowunBatang", serif;
+}

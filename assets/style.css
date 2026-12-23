@@ -1,0 +1,12 @@
+body { margin: 0; background: #fff; color: #000; font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-size: 16px; line-height: 1.75; }
+main { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+h1 { font-size: 26px; margin: 0 0 4px; }
+h2 { font-size: 18px; margin: 48px 0 8px; padding-top: 16px; border-top: 1px solid #000; }
+h3 { font-size: 16px; margin: 24px 0 4px; }
+a { color: #000; }
+img { display: block; max-width: 100%; height: auto; margin: 12px 0; border: 1px solid #000; }
+table { border-collapse: collapse; margin: 8px 0; }
+th, td { border-bottom: 1px solid #000; padding: 4px 16px 4px 0; text-align: left; }
+code { font-family: Consolas, monospace; font-size: 14px; }
+pre { border-left: 1px solid #000; padding-left: 12px; overflow-x: auto; }
+hr { border: 0; border-top: 1px solid #000; margin: 32px 0; }

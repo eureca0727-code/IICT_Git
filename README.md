@@ -1,28 +1,55 @@
-# IICT_Git
+# 신지훈 과제 아카이브
 
-ICS_BEG 과제 저장소입니다.
+2026-2 정보문화기술입문 개인 과제 모음. 2021-18884 신지훈
 
-## assignment1 — 사진 기반 점묘 스케치 (p5.js)
+## 1. Photo
 
-`photo.jpg`의 픽셀 색을 샘플링해서, 도형을 반복해 찍는 방식으로 사진을 다시 그리는 p5.js 스케치입니다.
-화면을 세 영역으로 나누고, 영역마다 다른 붓 터치를 씁니다.
+![HW1](thumbnails/hw1.png)
 
-| 영역 | 도형 | 개수 |
-|------|------|------|
-| 하늘 (sky) | 원 (지름 6–20px) | 3,000 |
-| 숲 (forest) | 세로로 긴 직사각형 | 6,400 |
-| 풀밭 (grass) | 기울어진 타원 (±30°) | 24,000 |
+버들골 사진의 픽셀 색을 뽑아서 원, 직사각형, 타원을 수만 번 찍어 인상주의 그림처럼 다시 그렸다.
 
-영역 경계는 두 점을 잇는 직선(`lineY`)으로 정했습니다.
+[스케치 보기](assignment1/) · [보고서](assignment1/report.md)
 
-### 실행 방법
+## 2. Random
 
-`assignment1/index.html`을 로컬 서버로 엽니다(VS Code Live Server 등). 이미지를 불러와야 해서 파일을 그냥 더블클릭하면 실행되지 않을 수 있습니다.
+![HW2](thumbnails/hw2.png)
 
-### 파일 구성
+Perlin noise로 점들이 물결처럼 일렁이게 만들었다. 클릭하면 랜덤 값이 바뀌면서 처음부터 다시 그린다.
 
-- `sketch.js` — 스케치 코드
-- `index.html`, `style.css` — 페이지
-- `libraries/` — p5.js, p5.sound
-- `photo.jpg` — 원본 사진
-- `프레젠테이션1.pdf` — 과제 발표 자료
+[스케치 보기](assignment2/) · [보고서](assignment2/report.md)
+
+## 3. Button
+
+![HW3](thumbnails/hw3.png)
+
+버튼을 누르면 옆에서 기계가 나와 버튼을 도로 꺼 버리는 쓸모없는 기계(Useless Machine).
+
+[스케치 보기](assignment3/) · [보고서](assignment3/report.md)
+
+## 4. Idea Market
+
+![HW4](thumbnails/hw4.png)
+
+사람이 그린 그림을 다음 사람과 AI가 같이 맞히는 게임 아이디어, "기계를 이겨보자".
+
+[보고서](assignment4/report.md)
+
+## 5. Visualization
+
+![HW5](thumbnails/hw5.png)
+
+예전에 태양광 발전량 예측에 썼던 LightGBM이 데이터를 어떻게 나누는지 NOAA 날씨 데이터로 시각화했다.
+
+[스케치 보기](assignment5/) · [보고서](assignment5/report.md)
+
+## 6. What If It Existed?
+
+![HW6](thumbnails/hw6.png)
+
+현실에는 있을 수 없는 펜로즈 계단을 만들고, 기울여서 공이 끝없이 굴러 내려가게 했다.
+
+[스케치 보기](assignment6/) · [보고서](assignment6/report.md)
+
+---
+
+저장소: [github.com/eureca0727-code/IICT_Git](https://github.com/eureca0727-code/IICT_Git)
