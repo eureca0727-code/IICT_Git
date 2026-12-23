@@ -15,7 +15,9 @@
     function fit(d) {
       var f = d.querySelector('iframe'); if (!f) return;
       var w = +d.dataset.w, h = +d.dataset.h;
-      var s = Math.min(1, d.parentNode.clientWidth / w);
+      var cs = getComputedStyle(d.parentNode);
+      var avail = d.parentNode.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 2;
+      var s = Math.min(1, avail / w);
       f.style.width = w + 'px'; f.style.height = h + 'px';
       f.style.transform = 'scale(' + s + ')';
       d.style.width = (w * s) + 'px'; d.style.height = (h * s) + 'px';
